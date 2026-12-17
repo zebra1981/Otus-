@@ -34,7 +34,7 @@
 
 
   ## Spine to Leaf	
-    10.20.0.0/24	        88 ×	/31  22 Leaf × 4 Spine 	
+    10.20.0.0/24	        88 × /31   22 Leaf × 4 Spine 	
 
   ## Loopback                  
     10.255.0.0/24        220 × /32   Loopback серверов

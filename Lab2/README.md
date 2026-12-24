@@ -196,7 +196,11 @@
 
   # *Диагностика протокола OSPF на оболрудовании*
 
-
+      Leaf1#sho ip osp neighbor
+       Neighbor ID     Instance VRF      Pri State                  Dead Time   Address         Interface
+       10.255.2.1      1        default  0   FULL                   00:00:34    10.20.0.1       Ethernet1
+       10.255.2.2      1        default  0   FULL                   00:00:32    10.20.0.3       Ethernet2
+       10.255.2.3      1        default  0   FULL                   00:00:36    10.20.0.5       Ethernet3
 
 
    

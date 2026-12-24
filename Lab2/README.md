@@ -37,3 +37,27 @@
      redistribute connected
      network 10.255.1.1/32 area 0.0.0.0
      
+### *LEAF2*
+  interface Ethernet1
+   description to_Spine1
+   no switchport
+   ip address 10.20.0.6/31
+   ip ospf network point-to-point
+   ip ospf mtu-ignore
+   ip ospf area 0.0.0.0
+  
+  interface Ethernet2
+   description to_Spine2
+   no switchport
+   ip address 10.20.0.8/31
+   ip ospf network point-to-point
+   ip ospf mtu-ignore
+   ip ospf area 0.0.0.0
+  
+  interface Ethernet3
+   description to_Spine3
+   no switchport
+   ip address 10.20.0.10/31
+   ip ospf network point-to-point
+   ip ospf mtu-ignore
+   ip ospf area 0.0.0.0

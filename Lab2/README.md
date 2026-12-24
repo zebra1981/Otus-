@@ -61,3 +61,12 @@
      ip ospf network point-to-point
      ip ospf mtu-ignore
      ip ospf area 0.0.0.0
+
+    interface Loopback0
+     ip address 10.255.1.2/32
+
+    router ospf 1
+     router-id 10.255.1.2
+     redistribute connected
+     network 10.255.1.2/32 area 0.0.0.0
+

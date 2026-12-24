@@ -71,7 +71,7 @@
      network 10.255.1.2/32 area 0.0.0.0
 
  ### *LEAF3*
-   interface Ethernet1
+    interface Ethernet1
     description Spine1
     no switchport
     ip address 10.20.0.12/31
@@ -79,7 +79,7 @@
     ip ospf mtu-ignore
     ip ospf area 0.0.0.0
     
-   interface Ethernet2
+    interface Ethernet2
     description Spine2
     no switchport
     ip address 10.20.0.14/31
@@ -87,7 +87,7 @@
     ip ospf mtu-ignore
     ip ospf area 0.0.0.0
 
-   interface Ethernet3
+    interface Ethernet3
     description Spine3
     no switchport
     ip address 10.20.0.16/31

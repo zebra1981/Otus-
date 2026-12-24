@@ -138,7 +138,7 @@
 
    ### *SPINE2*
       interface Ethernet1
-       description to_Spine1
+       description to_Leaf1
        no switchport
        ip address 10.20.0.3/31
        ip ospf network point-to-point
@@ -146,7 +146,7 @@
        ip ospf area 0.0.0.0
 
       interface Ethernet2
-       description to_Spine2
+       description to_Leaf2
        no switchport
        ip address 10.20.0.9/31
        ip ospf network point-to-point
@@ -154,9 +154,14 @@
        ip ospf area 0.0.0.0
 
       interface Ethernet3
-       description to_Spine3
+       description to_Leaf3
        no switchport
        ip address 10.20.0.15/31
        ip ospf network point-to-point
        ip ospf mtu-ignore
        ip ospf area 0.0.0.0
+
+   ### *SPINE3*
+
+   
+       

@@ -70,3 +70,28 @@
      redistribute connected
      network 10.255.1.2/32 area 0.0.0.0
 
+ ### *LEAF3*
+   interface Ethernet1
+    description Spine1
+    no switchport
+    ip address 10.20.0.12/31
+    ip ospf network point-to-point
+    ip ospf mtu-ignore
+    ip ospf area 0.0.0.0
+    
+   interface Ethernet2
+    description Spine2
+    no switchport
+    ip address 10.20.0.14/31
+    ip ospf network point-to-point
+    ip ospf mtu-ignore
+    ip ospf area 0.0.0.0
+
+   interface Ethernet3
+    description Spine3
+    no switchport
+    ip address 10.20.0.16/31
+    ip ospf network point-to-point
+    ip ospf mtu-ignore
+    ip ospf area 0.0.0.0
+

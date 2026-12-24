@@ -5,8 +5,7 @@
  ##   *На основе данных лабораторной работы №1 производим настройки*
 
 ### *LEAF1*
-
-   interface Ethernet1
+    interface Ethernet1
      description to_Spine1
      no switchport
      ip address 10.20.0.0/31

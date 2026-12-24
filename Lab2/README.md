@@ -38,8 +38,7 @@
      network 10.255.1.1/32 area 0.0.0.0
      
 ### *LEAF2*
-
- interface Ethernet1
+interface Ethernet1
    description to_Spine1
    no switchport
    ip address 10.20.0.6/31

@@ -14,7 +14,7 @@
      ip ospf mtu-ignore
      ip ospf area 0.0.0.0
      
-     interface Ethernet2
+    interface Ethernet2
      description to_Spine2
      no switchport
      ip address 10.20.0.2/31

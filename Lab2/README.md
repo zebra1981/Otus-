@@ -194,7 +194,7 @@
        redistribute connected
        network 10.255.2.3/32 area 0.0.0.0
 
-  # *Диагностика протокола OSPF на оболрудовании*
+  # *Диагностика протокола OSPF на оборудовании*
 
       Leaf1#sho ip osp neighbor
        Neighbor ID     Instance VRF      Pri State                  Dead Time   Address         Interface

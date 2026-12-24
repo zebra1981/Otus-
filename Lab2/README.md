@@ -162,6 +162,39 @@
        ip ospf area 0.0.0.0
 
    ### *SPINE3*
+      interface Ethernet1
+       description to_Leaf1
+       no switchport
+       ip address 10.20.0.5/31
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf area 0.0.0.0
+
+      interface Ethernet2
+       description to_Leaf2
+       no switchport
+       ip address 10.20.0.11/31
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf area 0.0.0.0
+
+      interface Ethernet3
+       description to_Leaf3
+       no switchport
+       ip address 10.20.0.17/31
+       ip ospf network point-to-point
+       ip ospf mtu-ignore
+       ip ospf area 0.0.0.0
+
+      interface Loopback0
+       ip address 10.255.2.3/32
+
+      router ospf 1
+       router-id 10.255.2.3
+       redistribute connected
+       network 10.255.2.3/32 area 0.0.0.0
+
+
 
    
        

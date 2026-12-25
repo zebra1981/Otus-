@@ -196,27 +196,27 @@
 
   # *Диагностика протокола OSPF на оборудовании*
   
-  ## ***Определение соседства OSPF***
+  ## *Определение соседства OSPF*
    ##### Leaf1#sho ip osp neighbor
        Neighbor ID     Instance VRF      Pri State                  Dead Time   Address         Interface
        10.255.2.1      1        default  0   FULL                   00:00:34    10.20.0.1       Ethernet1
        10.255.2.2      1        default  0   FULL                   00:00:32    10.20.0.3       Ethernet2
        10.255.2.3      1        default  0   FULL                   00:00:36    10.20.0.5       Ethernet3
 
-       Leaf2#sho ip ospf neighbor
+   ##### Leaf2#sho ip ospf neighbor
         Neighbor ID     Instance VRF      Pri State                  Dead Time   Address         Interface
         10.255.2.2      1        default  0   FULL                   00:00:29    10.20.0.9       Ethernet2
         10.255.2.1      1        default  0   FULL                   00:00:30    10.20.0.7       Ethernet1
         10.255.2.3      1        default  0   FULL                   00:00:33    10.20.0.11      Ethernet3
 
-        Leaf3#sho ip ospf neighbor 
+   ##### Leaf3#sho ip ospf neighbor 
          Neighbor ID     Instance VRF      Pri State                  Dead Time   Address         Interface
          10.255.2.2      1        default  0   FULL                   00:00:30    10.20.0.15      Ethernet2
          10.255.2.1      1        default  0   FULL                   00:00:29    10.20.0.13      Ethernet1
          10.255.2.3      1        default  0   FULL                   00:00:36    10.20.0.17      Ethernet3
 
-   ### ***Таблица маршрутизации***
-      Leaf1#sho ip route 
+   ## *Таблица маршрутизации*
+   ##### Leaf1#sho ip route 
        C        10.20.0.0/31
            directly connected, Ethernet1
        C        10.20.0.2/31

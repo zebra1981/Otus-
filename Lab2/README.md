@@ -306,3 +306,41 @@
            via 10.20.0.9, Ethernet2
        O        10.255.2.3/32 [110/20]
            via 10.20.0.11, Ethernet3
+
+   ##### Leaf3#sho ip route 
+       O        10.20.0.0/31 [110/20]
+           via 10.20.0.13, Ethernet1
+       O        10.20.0.2/31 [110/20]
+           via 10.20.0.15, Ethernet2
+       O        10.20.0.4/31 [110/20]
+           via 10.20.0.17, Ethernet3
+       O        10.20.0.6/31 [110/20]
+           via 10.20.0.13, Ethernet1
+       O        10.20.0.8/31 [110/20]
+           via 10.20.0.15, Ethernet2
+       O        10.20.0.10/31 [110/20]
+           via 10.20.0.17, Ethernet3
+       C        10.20.0.12/31
+           directly connected, Ethernet1
+       C        10.20.0.14/31
+           directly connected, Ethernet2
+       C        10.20.0.16/31
+           directly connected, Ethernet3
+       O        10.255.1.1/32 [110/30]
+           via 10.20.0.13, Ethernet1
+           via 10.20.0.15, Ethernet2
+           via 10.20.0.17, Ethernet3
+       O        10.255.1.2/32 [110/30]
+           via 10.20.0.13, Ethernet1
+           via 10.20.0.15, Ethernet2
+           via 10.20.0.17, Ethernet3
+       C        10.255.1.3/32
+           directly connected, Loopback0
+       O        10.255.2.1/32 [110/20]
+           via 10.20.0.13, Ethernet1
+       O        10.255.2.2/32 [110/20]
+           via 10.20.0.15, Ethernet2
+       O        10.255.2.3/32 [110/20]
+           via 10.20.0.17, Ethernet3
+
+           

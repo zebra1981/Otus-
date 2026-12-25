@@ -195,7 +195,8 @@
        network 10.255.2.3/32 area 0.0.0.0
 
   # *Диагностика протокола OSPF на оборудовании*
-
+  
+  # **Определение соседства**
       Leaf1#sho ip osp neighbor
        Neighbor ID     Instance VRF      Pri State                  Dead Time   Address         Interface
        10.255.2.1      1        default  0   FULL                   00:00:34    10.20.0.1       Ethernet1

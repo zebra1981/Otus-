@@ -211,7 +211,30 @@
        is-type level-2
        address-family ipv4 unicast
    
+ # *Диагностика протокола ISIS на оборудовании*
+ ## *Определение соседства ISIS* 
 
-   
+    Leaf1#sho isis neighbors  
+    Instance  VRF      System Id        Type Interface          SNPA              State Hold time   Circuit Id          
+    lab       default  Spine1           L2   Ethernet1          P2P               UP    29          17                  
+    lab       default  Spine2           L2   Ethernet2          P2P               UP    25          14                  
+    lab       default  Spine3           L2   Ethernet3          P2P               UP    26          1B  
+
+    Leaf2#show isis neighbors  
+    Instance  VRF      System Id        Type Interface          SNPA              State Hold time   Circuit Id          
+    lab       default  Spine1           L2   Ethernet1          P2P               UP    27          18                  
+    lab       default  Spine2           L2   Ethernet2          P2P               UP    24          16                  
+    lab       default  Spine3           L2   Ethernet3          P2P               UP    22          1D            
+
+    Leaf3#show isis neighbors  
+    Instance  VRF      System Id        Type Interface          SNPA              State Hold time   Circuit Id          
+    lab       default  Spine1           L2   Ethernet1          P2P               UP    28          15                  
+    lab       default  Spine2           L2   Ethernet2          P2P               UP    28          13                  
+    lab       default  Spine3           L2   Ethernet3          P2P               UP    29          1F    
+
+   ## *Таблица маршрутизации*
+ 
+
+    
 
 

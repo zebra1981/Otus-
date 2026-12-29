@@ -234,7 +234,175 @@
 
    ## *Таблица маршрутизации*
  
+   #### Leaf1#sho ip route isis
+    
+     I L2     10.20.0.6/31 [115/20]
+           via 10.20.0.1, Ethernet1
+     I L2     10.20.0.8/31 [115/20]
+           via 10.20.0.3, Ethernet2
+     I L2     10.20.0.10/31 [115/20]
+           via 10.20.0.5, Ethernet3
+     I L2     10.20.0.12/31 [115/20]
+           via 10.20.0.1, Ethernet1
+     I L2     10.20.0.14/31 [115/20]
+           via 10.20.0.3, Ethernet2
+     I L2     10.20.0.16/31 [115/20]
+           via 10.20.0.5, Ethernet3
+     I L2     10.255.1.2/32 [115/30]
+           via 10.20.0.1, Ethernet1
+           via 10.20.0.3, Ethernet2
+           via 10.20.0.5, Ethernet3
+     I L2     10.255.1.3/32 [115/30]
+           via 10.20.0.1, Ethernet1
+           via 10.20.0.3, Ethernet2
+           via 10.20.0.5, Ethernet3
+     I L2     10.255.2.1/32 [115/20]
+           via 10.20.0.1, Ethernet1
+     I L2     10.255.2.2/32 [115/20]
+           via 10.20.0.3, Ethernet2
+     I L2     10.255.2.3/32 [115/20]
+           via 10.20.0.5, Ethernet3
 
+   ### Leaf2#sho ip route isis
+     I L2     10.20.0.0/31 [115/20]
+           via 10.20.0.7, Ethernet1
+     I L2     10.20.0.2/31 [115/20]
+           via 10.20.0.9, Ethernet2
+     I L2     10.20.0.4/31 [115/20]
+           via 10.20.0.11, Ethernet3
+     I L2     10.20.0.12/31 [115/20]
+           via 10.20.0.7, Ethernet1
+     I L2     10.20.0.14/31 [115/20]
+           via 10.20.0.9, Ethernet2
+     I L2     10.20.0.16/31 [115/20]
+           via 10.20.0.11, Ethernet3
+     I L2     10.255.1.1/32 [115/30]
+           via 10.20.0.7, Ethernet1
+           via 10.20.0.9, Ethernet2
+           via 10.20.0.11, Ethernet3
+     I L2     10.255.1.3/32 [115/30]
+           via 10.20.0.7, Ethernet1
+           via 10.20.0.9, Ethernet2
+           via 10.20.0.11, Ethernet3
+     I L2     10.255.2.1/32 [115/20]
+           via 10.20.0.7, Ethernet1
+     I L2     10.255.2.2/32 [115/20]
+           via 10.20.0.9, Ethernet2
+     I L2     10.255.2.3/32 [115/20]
+           via 10.20.0.11, Ethernet3
+
+   ### Leaf3#sho ip route isis
+            I L2     10.20.0.0/31 [115/20]
+           via 10.20.0.13, Ethernet1
+            I L2     10.20.0.2/31 [115/20]
+           via 10.20.0.15, Ethernet2
+            I L2     10.20.0.4/31 [115/20]
+           via 10.20.0.17, Ethernet3
+            I L2     10.20.0.6/31 [115/20]
+           via 10.20.0.13, Ethernet1
+            I L2     10.20.0.8/31 [115/20]
+           via 10.20.0.15, Ethernet2
+            I L2     10.20.0.10/31 [115/20]
+           via 10.20.0.17, Ethernet3
+            I L2     10.255.1.1/32 [115/30]
+           via 10.20.0.13, Ethernet1
+           via 10.20.0.15, Ethernet2
+           via 10.20.0.17, Ethernet3
+            I L2     10.255.1.2/32 [115/30]
+           via 10.20.0.13, Ethernet1
+           via 10.20.0.15, Ethernet2
+           via 10.20.0.17, Ethernet3
+            I L2     10.255.2.1/32 [115/20]
+           via 10.20.0.13, Ethernet1
+            I L2     10.255.2.2/32 [115/20]
+           via 10.20.0.15, Ethernet2
+            I L2     10.255.2.3/32 [115/20]
+           via 10.20.0.17, Ethernet3
+
+   #### Spine1#sho ip route isis
+            I L2     10.20.0.2/31 [115/20]
+           via 10.20.0.0, Ethernet1
+            I L2     10.20.0.4/31 [115/20]
+           via 10.20.0.0, Ethernet1
+            I L2     10.20.0.8/31 [115/20]
+           via 10.20.0.6, Ethernet2
+            I L2     10.20.0.10/31 [115/20]
+           via 10.20.0.6, Ethernet2
+            I L2     10.20.0.14/31 [115/20]
+           via 10.20.0.12, Ethernet3
+            I L2     10.20.0.16/31 [115/20]
+           via 10.20.0.12, Ethernet3
+            I L2     10.255.1.1/32 [115/20]
+           via 10.20.0.0, Ethernet1
+            I L2     10.255.1.2/32 [115/20]
+           via 10.20.0.6, Ethernet2
+            I L2     10.255.1.3/32 [115/20]
+           via 10.20.0.12, Ethernet3
+            I L2     10.255.2.2/32 [115/30]
+           via 10.20.0.0, Ethernet1
+           via 10.20.0.6, Ethernet2
+           via 10.20.0.12, Ethernet3
+            I L2     10.255.2.3/32 [115/30]
+           via 10.20.0.0, Ethernet1
+           via 10.20.0.6, Ethernet2
+           via 10.20.0.12, Ethernet3
+
+   ### Spine2#show ip route
+           I L2     10.20.0.0/31 [115/20]
+           via 10.20.0.2, Ethernet1
+           I L2     10.20.0.4/31 [115/20]
+           via 10.20.0.2, Ethernet1
+           I L2     10.20.0.6/31 [115/20]
+           via 10.20.0.8, Ethernet2
+           I L2     10.20.0.10/31 [115/20]
+           via 10.20.0.8, Ethernet2
+           I L2     10.20.0.12/31 [115/20]
+           via 10.20.0.14, Ethernet3
+           I L2     10.20.0.16/31 [115/20]
+           via 10.20.0.14, Ethernet3
+           I L2     10.255.1.1/32 [115/20]
+           via 10.20.0.2, Ethernet1
+           I L2     10.255.1.2/32 [115/20]
+           via 10.20.0.8, Ethernet2
+           I L2     10.255.1.3/32 [115/20]
+           via 10.20.0.14, Ethernet3
+           I L2     10.255.2.1/32 [115/30]
+           via 10.20.0.2, Ethernet1
+           via 10.20.0.8, Ethernet2
+           via 10.20.0.14, Ethernet3
+           I L2     10.255.2.3/32 [115/30]
+           via 10.20.0.2, Ethernet1
+           via 10.20.0.8, Ethernet2
+           via 10.20.0.14, Ethernet3
+
+   ### Spine3#show ip route 
+           I L2     10.20.0.0/31 [115/20]
+           via 10.20.0.4, Ethernet1
+           I L2     10.20.0.2/31 [115/20]
+           via 10.20.0.4, Ethernet1
+           I L2     10.20.0.6/31 [115/20]
+           via 10.20.0.10, Ethernet2
+           I L2     10.20.0.8/31 [115/20]
+           via 10.20.0.10, Ethernet2
+           I L2     10.20.0.12/31 [115/20]
+           via 10.20.0.16, Ethernet3
+           I L2     10.20.0.14/31 [115/20]
+           via 10.20.0.16, Ethernet3
+           I L2     10.255.1.1/32 [115/20]
+           via 10.20.0.4, Ethernet1
+           I L2     10.255.1.2/32 [115/20]
+           via 10.20.0.10, Ethernet2
+           I L2     10.255.1.3/32 [115/20]
+           via 10.20.0.16, Ethernet3
+           I L2     10.255.2.1/32 [115/30]
+           via 10.20.0.4, Ethernet1
+           via 10.20.0.10, Ethernet2
+           via 10.20.0.16, Ethernet3
+           I L2     10.255.2.2/32 [115/30]
+           via 10.20.0.4, Ethernet1
+           via 10.20.0.10, Ethernet2
+           via 10.20.0.16, Ethernet3
+           
     
 
 

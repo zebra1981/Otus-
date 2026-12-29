@@ -10,7 +10,6 @@
      no switchport
      ip address 10.20.0.0/31
      ip ospf network point-to-point
-     ip ospf mtu-ignore
      ip ospf area 0.0.0.0
      
     interface Ethernet2
@@ -18,7 +17,6 @@
      no switchport
      ip address 10.20.0.2/31
      ip ospf network point-to-point
-     ip ospf mtu-ignore
      ip ospf area 0.0.0.0
      
     interface Ethernet3
@@ -26,7 +24,6 @@
      no switchport
      ip address 10.20.0.4/31
      ip ospf network point-to-point
-     ip ospf mtu-ignore
      ip ospf area 0.0.0.0
      
     interface Loopback0
@@ -43,7 +40,6 @@
      no switchport
      ip address 10.20.0.6/31
      ip ospf network point-to-point
-     ip1 ospf mtu-ignore
      ip ospf area 0.0.0.0
      
     interface Ethernet2
@@ -51,7 +47,6 @@
      no switchport
      ip address 10.20.0.8/31
      ip ospf network point-to-point
-     ip ospf mtu-ignore
      ip ospf area 0.0.0.0 
      
     interface Ethernet3
@@ -59,7 +54,6 @@
      no switchport
      ip address 10.20.0.10/31
      ip ospf network point-to-point
-     ip ospf mtu-ignore
      ip ospf area 0.0.0.0
 
     interface Loopback0
@@ -76,7 +70,6 @@
      no switchport
      ip address 10.20.0.12/31
      ip ospf network point-to-point
-     ip ospf mtu-ignore
      ip ospf area 0.0.0.0
     
     interface Ethernet2
@@ -84,7 +77,6 @@
      no switchport
      ip address 10.20.0.14/31
      ip ospf network point-to-point
-     ip ospf mtu-ignore
      ip ospf area 0.0.0.0
 
     interface Ethernet3
@@ -92,7 +84,6 @@
      no switchport
      ip address 10.20.0.16/31
      ip ospf network point-to-point
-     ip ospf mtu-ignore
      ip ospf area 0.0.0.0
 
     interface Loopback0
@@ -109,7 +100,6 @@
       no switchport
       ip address 10.20.0.1/31
       ip ospf network point-to-point
-      ip ospf mtu-ignore
       ip ospf area 0.0.0.0
 
      interface Ethernet2
@@ -117,7 +107,6 @@
       no switchport
       ip address 10.20.0.7/31
       ip ospf network point-to-point
-      ip ospf mtu-ignore
       ip ospf area 0.0.0.0
 
      interface Ethernet3
@@ -125,7 +114,6 @@
       no switchport
       ip address 10.20.0.13/31
       ip ospf network point-to-point
-      ip ospf mtu-ignore
       ip ospf area 0.0.0.0
 
      interface Loopback0
@@ -142,7 +130,6 @@
        no switchport
        ip address 10.20.0.3/31
        ip ospf network point-to-point
-       ip ospf mtu-ignore
        ip ospf area 0.0.0.0
 
       interface Ethernet2
@@ -150,7 +137,6 @@
        no switchport
        ip address 10.20.0.9/31
        ip ospf network point-to-point
-       ip ospf mtu-ignore
        ip ospf area 0.0.0.0
 
       interface Ethernet3
@@ -158,7 +144,6 @@
        no switchport
        ip address 10.20.0.15/31
        ip ospf network point-to-point
-       ip ospf mtu-ignore
        ip ospf area 0.0.0.0
 
    ### *SPINE3*
@@ -167,7 +152,6 @@
        no switchport
        ip address 10.20.0.5/31
        ip ospf network point-to-point
-       ip ospf mtu-ignore
        ip ospf area 0.0.0.0
 
       interface Ethernet2
@@ -175,7 +159,6 @@
        no switchport
        ip address 10.20.0.11/31
        ip ospf network point-to-point
-       ip ospf mtu-ignore
        ip ospf area 0.0.0.0
 
       interface Ethernet3
@@ -183,7 +166,6 @@
        no switchport
        ip address 10.20.0.17/31
        ip ospf network point-to-point
-       ip ospf mtu-ignore
        ip ospf area 0.0.0.0
 
       interface Loopback0

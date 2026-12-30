@@ -100,7 +100,7 @@
      isis enable lab
 
      router isis lab
-     net 49.0001.0102.5500.1001.00
+     net 49.0001.0102.5500.1003.00
      is-type level-2
      address-family ipv4 unicast
 
